@@ -9,3 +9,5 @@ list.json
 *.lock
 ~$*
 ~*.tmp
+CLAUDE_V1.md
+__pycache__/
